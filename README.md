@@ -1,12 +1,6 @@
-<a href="https://purvarasania.tech"><img src="header.svg" width="100%" alt="Hello world, meet Purva. An AI engineer/trader/photographer with chutzpah."></a>
+<picture><img src="header.svg" width="100%" alt="Hello world, meet Purva. An AI engineer/trader/photographer with chutzpah."></picture>
 
-<p align="center">
-<a href="https://purvarasania.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="key-portfolio-dark.webp"><img src="key-portfolio-light.webp" width="19%" alt="my portfolio"></picture></a>
-<a href="https://purvarasania.tech/Purva-Rasania-Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="key-resume-dark.webp"><img src="key-resume-light.webp" width="19%" alt="resume"></picture></a>
-<a href="https://www.linkedin.com/in/purva-rasania-7b44862a0/"><picture><source media="(prefers-color-scheme: dark)" srcset="key-linkedin-dark.webp"><img src="key-linkedin-light.webp" width="19%" alt="linkedin"></picture></a>
-<a href="https://www.instagram.com/diablo.encarnado/"><picture><source media="(prefers-color-scheme: dark)" srcset="key-instagram-dark.webp"><img src="key-instagram-light.webp" width="19%" alt="instagram"></picture></a>
-<a href="mailto:purva.rasania@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="key-mail-dark.webp"><img src="key-mail-light.webp" width="19%" alt="say hi"></picture></a>
-</p>
+<p align="center"><a href="https://purvarasania.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="key-portfolio-dark.webp"><img src="key-portfolio-light.webp" width="14%" alt="my portfolio"></picture></a><picture><img src="space.svg" width="5%" alt=""></picture><a href="https://purvarasania.tech/Purva-Rasania-Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="key-resume-dark.webp"><img src="key-resume-light.webp" width="14%" alt="resume"></picture></a><picture><img src="space.svg" width="5%" alt=""></picture><a href="https://www.linkedin.com/in/purva-rasania-7b44862a0/"><picture><source media="(prefers-color-scheme: dark)" srcset="key-linkedin-dark.webp"><img src="key-linkedin-light.webp" width="14%" alt="linkedin"></picture></a><picture><img src="space.svg" width="5%" alt=""></picture><a href="https://www.instagram.com/diablo.encarnado/"><picture><source media="(prefers-color-scheme: dark)" srcset="key-instagram-dark.webp"><img src="key-instagram-light.webp" width="14%" alt="instagram"></picture></a><picture><img src="space.svg" width="5%" alt=""></picture><a href="mailto:purva.rasania@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="key-mail-dark.webp"><img src="key-mail-light.webp" width="14%" alt="say hi"></picture></a></p>
 
 ### Hi, I'm Purva.
 
@@ -20,20 +14,17 @@ Off the clock, it's charts and [cameras](https://purvarasania.tech/photos/).
 
 Tap one to see how it works. All fifteen are [on my site](https://purvarasania.tech/projects/).
 
-<p align="center">
-<a href="https://purvarasania.tech/work/vaani/"><img src="card-vaani.webp" width="49%" alt="Vaani: AI voices in English, Hindi and Gujarati. Read the case study."></a>
-<a href="https://purvarasania.tech/work/replypal/"><img src="card-replypal.webp" width="49%" alt="ReplyPal: Runs a business's WhatsApp around the clock. Read the case study."></a><br>
-<a href="https://purvarasania.tech/work/tradelab/"><img src="card-tradelab.webp" width="49%" alt="TradeLab: Stress-tests trading ideas on years of market data. Read the case study."></a>
-<a href="https://purvarasania.tech/work/fitcheck/"><img src="card-fitcheck.webp" width="49%" alt="Fitcheck: Turns your phone into a fitting room. Read the case study."></a><br>
-<a href="https://purvarasania.tech/work/reelsmith/"><img src="card-reelsmith.webp" width="49%" alt="Reelsmith: Script in, animated video out. Read the case study."></a>
-<a href="https://purvarasania.tech/work/easyread/"><img src="card-easyread.webp" width="49%" alt="EasyRead: Point it at a page, get plain language back. Read the case study."></a><br>
-<a href="https://purvarasania.tech/work/neuroassist/"><img src="card-neuroassist.webp" width="49%" alt="NeuroAssist: Helps schools catch early signs of autism and ADHD. Read the case study."></a>
-<a href="https://purvarasania.tech/work/arise/"><img src="card-arise.webp" width="49%" alt="Arise: Turns daily exercise into a game. Read the case study."></a>
-</p>
+<p align="center"><a href="https://purvarasania.tech/work/vaani/"><img src="card-vaani.webp" width="47%" alt="Vaani: AI voices in English, Hindi and Gujarati. Read the case study."></a><picture><img src="space.svg" width="3%" alt=""></picture><a href="https://purvarasania.tech/work/replypal/"><img src="card-replypal.webp" width="47%" alt="ReplyPal: Runs a business's WhatsApp around the clock. Read the case study."></a></p>
+
+<p align="center"><a href="https://purvarasania.tech/work/tradelab/"><img src="card-tradelab.webp" width="47%" alt="TradeLab: Stress-tests trading ideas on years of market data. Read the case study."></a><picture><img src="space.svg" width="3%" alt=""></picture><a href="https://purvarasania.tech/work/fitcheck/"><img src="card-fitcheck.webp" width="47%" alt="Fitcheck: Turns your phone into a fitting room. Read the case study."></a></p>
+
+<p align="center"><a href="https://purvarasania.tech/work/reelsmith/"><img src="card-reelsmith.webp" width="47%" alt="Reelsmith: Script in, animated video out. Read the case study."></a><picture><img src="space.svg" width="3%" alt=""></picture><a href="https://purvarasania.tech/work/easyread/"><img src="card-easyread.webp" width="47%" alt="EasyRead: Point it at a page, get plain language back. Read the case study."></a></p>
+
+<p align="center"><a href="https://purvarasania.tech/work/neuroassist/"><img src="card-neuroassist.webp" width="47%" alt="NeuroAssist: Helps schools catch early signs of autism and ADHD. Read the case study."></a><picture><img src="space.svg" width="3%" alt=""></picture><a href="https://purvarasania.tech/work/arise/"><img src="card-arise.webp" width="47%" alt="Arise: Turns daily exercise into a game. Read the case study."></a></p>
 
 ### Four chapters so far
 
-<a href="https://purvarasania.tech/#experience"><img src="experience.webp" width="100%" alt="My experience as a strip of film: Diploma, 2020 to 2023; B.Tech, 2023 to 2026; AI Intern, January to June 2026; AI Engineer, July 2026 to now."></a>
+<picture><img src="film-start.webp" width="23.6719%" alt="My experience as a strip of film"></picture><a href="https://purvarasania.tech/#diploma"><img src="film-diploma.webp" width="15.0000%" alt="Diploma, 2020 - 2023"></a><a href="https://purvarasania.tech/#btech"><img src="film-btech.webp" width="15.0000%" alt="B.Tech, 2023 - 2026"></a><a href="https://purvarasania.tech/#ai-intern"><img src="film-ai-intern.webp" width="15.0000%" alt="AI Intern, Jan - Jun 2026"></a><a href="https://purvarasania.tech/#ai-engineer"><img src="film-ai-engineer.webp" width="15.0000%" alt="AI Engineer, Jul 2026 - now"></a><picture><img src="film-end.webp" width="16.3281%" alt="to be continued"></picture>
 
 ### What I work with
 
@@ -41,4 +32,4 @@ Tap one to see how it works. All fifteen are [on my site](https://purvarasania.t
 **Computer vision:** OpenCV, RF-DETR, object and keypoint detection, pose estimation, OCR<br>
 **Data and deployment:** NumPy, Pandas, Docker, AWS EC2, Git
 
-<img src="contributions.svg" width="100%" alt="My GitHub contributions in the last year, a square for each day, above a sea with two hands rising out of it: one says OK, the other holds up a camera.">
+<picture><img src="contributions.svg" width="100%" alt="My GitHub contributions in the last year, a square for each day, above a sea with two hands rising out of it: one says OK, the other holds up a camera."></picture>
